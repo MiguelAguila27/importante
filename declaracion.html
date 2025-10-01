@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Para mi Ailuum 💖</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+    <!-- 🌸 Sección 1: Intro con flores -->
+    <section class="section active" id="section1">
+        <div class="flowers">
+            <div class="flower flower1"></div>
+            <div class="flower flower2"></div>
+            <div class="flower flower3"></div>
+        </div>
+        <h1 class="intro-title">Para mi Ailuum ❤‍🩹</h1>
+        <button class="btn" onclick="nextSection(2)">Entrar</button>
+    </section>
+
+    <!-- 💌 Sección 2: Primera carta -->
+    <section class="section" id="section2">
+        <div class="content">
+            <div class="card">
+                <p>Quién iba a decir que aquel 23 de agosto nos volveríamos <br>
+                    tan especiales el uno para el otro.<br>
+                    Bailamos, nos divertimos y, con el paso del tiempo, fuimos creando un lazo único. Me encanta cómo
+                    nos entendemos, cómo reímos juntos y cómo cada momento compartido nos acerca más. 💕</p>
+                <button class="btn" onclick="nextSection(3)">Siguiente</button>
+
+                <!-- PNG decorativa esquina inferior izquierda -->
+                <img src="img/Imagen1.png" alt="Decoración" class="corner-left">
+            </div>
+            <div class="photo">
+                <img src="img/foto1.jpg" alt="Foto juntos">
+            </div>
+        </div>
+    </section>
+
+    <!-- 💌 Sección 3: Segunda carta -->
+    <section class="section" id="section3">
+        <div class="content hearts-bg">
+            <div class="card">
+                <p>
+                    Por eso te amo tanto y deseo que sigamos compartiendo muchas más experiencias y momentos juntos. Te
+                    amo más de lo que las palabras pueden expresar, y quiero que nuestro tiempo juntos siga creciendo
+                    cada día.
+                </p>
+                <button class="btn" onclick="nextSection(4)">Siguiente</button>
+
+                <!-- PNG decorativa esquina inferior izquierda -->
+                <img src="img/Imagen2.png" alt="Decoración" class="corner-left">
+            </div>
+            <div class="photo photo-right">
+                <img src="img/foto2.jpg" alt="Foto romántica">
+            </div>
+        </div>
+    </section>
+
+    <!-- 💌 Sección 4: Final -->
+    <section class="section" id="section4">
+        <div class="final">
+            <h2>Gracias por existir</h2>
+            <p>Cada momento contigo es un regalo,
+                habrá una sorpresa para ti cuando la mariposa vuele.</p>
+            <button class="btn" onclick="nextSection(1)">Volver al inicio</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
